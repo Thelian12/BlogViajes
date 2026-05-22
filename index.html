@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Viajes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <!--Es la cabecera del sitio, aqui va el logo y a veces el menu principal, esta el logotico solo-->
+    <header class="site-header contenedor">
+        <img src="img/logo.png" alt="logotico">
+    </header>
+
+    <!--Barra que ocupa todo el ancho, aqui esta el menu movil y la navegacion principal-->
+    <div class="barra"> <!--Toma todo el espacio disponible-->
+        <!--Menu de un nivel usar nav si es de varios usar ul-->
+
+        <a href="#nav" class="mobile-menu">
+         <i class="fa-solid fa-bars"></i>
+        </a>
+        <!--Navegacion principal, contiene enlaces a secciones, inicio, nosotros, blog etc-->
+        <nav id="nav" class="navegacion-principal contenedor"><!--Navegacion para seleecionar con CSS-->
+            <a href="#">Inicio</a>
+            <a href="#">Nostros</a>
+            <a href="#">Blog</a>
+            <a href="#">Tienda</a>
+            <a href="#">Contacto</a>
+
+            <a href="#" class="cerrar">
+                <i class="fa-solid fa-xmark"></i>
+            </a>
+        </nav>
+    </div>
+
+    <!--Contenedor que agrupa el contenido princiapl la clase clearfix se usa para manejar flotados y evitar que el contenedor colapse-->
+    <div class="contenedor clearfix">
+        <!--Contenido principal aqui van los article que son secciones diferentes dentro de una pagina, cada articulo es independiente, titulo, imagen y texto diferente-->
+        <main class="contenido-principal">
+            <article class="entrada"> <!--contenido  independiente, entradas de blog, noticias, -->
+                <h2>Viajar a Londres </h2>
+                <img src="img/imagen_1.jpg" alt="Imagen Viaje a Londres">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est similique quibusdam temporibus? Delectus consequuntur, eum molestias magnam cupiditate a cumque corporis assumenda, quam non soluta excepturi officia, reiciendis distinctio totam.</p>        
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, sapiente, unde est voluptas sit magnam veniam iure vero porro quod illo nam optio exercitationem facilis omnis rerum. Sunt, explicabo error!</p>
+                <a href="#" class="boton">Leer Más</a>
+            </article>
+            <!--Segundo article-->
+            <article class="entrada"> <!--contenido  independiente, entradas de blog, noticias, -->
+                <h2>Puente de la Torre</h2>
+                <img src="img/imagen_2.jpg" alt="Puente de laa Torre">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est similique quibusdam temporibus? Delectus consequuntur, eum molestias magnam cupiditate a cumque corporis assumenda, quam non soluta excepturi officia, reiciendis distinctio totam.</p>        
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, sapiente, unde est voluptas sit magnam veniam iure vero porro quod illo nam optio exercitationem facilis omnis rerum. Sunt, explicabo error!</p>
+                <a href="#" class="boton">Leer Más</a>
+            </article>
+            <!--Tercer article-->
+            <article class="entrada"> <!--contenido  independiente, entradas de blog, noticias, -->
+                <h2>Metro de Londres</h2>
+                <img src="img/imagen_3.jpg" alt="Metro de Londres">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est similique quibusdam temporibus? Delectus consequuntur, eum molestias magnam cupiditate a cumque corporis assumenda, quam non soluta excepturi officia, reiciendis distinctio totam.</p>        
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, sapiente, unde est voluptas sit magnam veniam iure vero porro quod illo nam optio exercitationem facilis omnis rerum. Sunt, explicabo error!</p>
+                <a href="#" class="boton">Leer Más</a>
+            </article>
+        </main>
+
+       <!--Barra lateral contiene una seccion de otros posts con una lista de enlaces o entradas el aside se usa para contenido compelementario -->
+        <aside class="sidebar">
+            <section class="otras-entradas"> <!--Regla section se usa cuando hay un h2 o el primer hijo sea un heading -->
+                <h2>Otros Posts</h2>
+                <ul>
+                    <li><a href="#">Entrada 1</a></li>
+                    <li><a href="#">Entrada 2</a></li>
+                    <li><a href="#">Entrada 3</a></li>
+                    <li><a href="#">Entrada 4</a></li>
+                </ul>
+            </section>
+        </aside>
+    </div><!--Cierre del contenedor-->
+    <!--Pie de pagina con 2 secciones -->
+    <footer class="footer-sitio">
+        <div class="contenedor clearfix">
+            <!--Texto sobre el blog-->
+            <section class="nosotros">
+                <h2>Sobre Nosotros</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni, odio! Molestiae reiciendis reprehenderit debitis aperiam culpa modi illum amet blanditiis similique, nam autem beatae, earum accusantium! Dolores officiis non dignissimos.</p>
+            </section>
+            <section class="menu">
+                <h2>Menú de Navegación</h2>
+                <nav>
+                    <a href="#">Inicio</a>
+                    <a href="#">Nostros</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Tienda</a>
+                    <a href="#">Contacto</a>
+                </nav>
+            </section>
+        </div>
+
+        <p class="copyright">BlogdeViajes Todos los derechos reservados 2026 &copy;</p>
+    </footer>
+</body>
+
+</html>
